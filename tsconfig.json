@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2016",      // Versi JavaScript tujuan
+    "module": "commonjs",    // Sistem modul yang digunakan Node.js
+    "rootDir": "./src",      // Folder utama kode .ts
+    "outDir": "./dist",      // Folder output untuk file .js hasil kompilasi
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,          // Mengaktifkan semua aturan ketat
+    "skipLibCheck": true
+  }
+}
